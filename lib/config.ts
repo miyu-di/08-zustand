@@ -1,0 +1,4 @@
+export const SITE_URL = "https://08-zustand.vercel.app";
+
+export const OG_IMAGE =
+  "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg";
